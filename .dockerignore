@@ -1,0 +1,16 @@
+.git
+.gitignore
+.vscode
+.idea
+*.md
+README.md
+NOTICE
+plan.md
+AGENT.md
+examples/
+docs/
+.DS_Store
+Thumbs.db
+*.tf
+*.tfstate
+.terraform/
